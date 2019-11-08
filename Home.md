@@ -1,1 +1,2 @@
 # Welcome to the Soldier Tycoon Wiki!
+Soldier Tycoon is a game where you can hire soldiers to fend off raiders and hire workers to produce gold. You can grind soldiers and gamble your money away in this game!
