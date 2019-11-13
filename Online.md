@@ -1,11 +1,11 @@
 # Soldier Tycoon Online
-[Soldier Tycoon Online](gcreeper00.github.io/Soldier-Tycoon) is an online game that can be played on any computer.
+[Soldier Tycoon Online](https://gcreeper00.github.io/Soldier-Tycoon/) is an online game that can be played on any computer.
 
 To access Soldier Tycoon:
 
 Go to README.md and click the Soldier Tycoon Online link
 
-Go to gcreeper00.github.io/Soldier-Tycoon 
+Go to https://gcreeper00.github.io/Soldier-Tycoon/
 
 
 
