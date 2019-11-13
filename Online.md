@@ -5,5 +5,7 @@
 # Soldier Tycoon Version Tracker
 
 **Open Beta 0.2.3**
+
+
 Compacted Top Bar so when you hover over buy soldiers, there is a drop down menu.
 Reformatted the help menu so that it complies with the last update.
