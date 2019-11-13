@@ -9,6 +9,6 @@ Soldier Tycoon Online is an online game that can be accessed by going to the REA
 
 
 # Soldier Tycoon Version Tracker
-**Open Beta 0.2.1**
-
-Added Soldier Graphics, fixed text formatting.
+**Open Beta 0.2.3**
+Compacted Top Bar so when you hover over buy soldiers, there is a drop down menu.
+Reformatted the help menu so that it complies with the last update.
