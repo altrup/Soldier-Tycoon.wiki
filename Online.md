@@ -4,7 +4,6 @@
 
 # Soldier Tycoon Version Tracker
 
-**Open Beta 0.2.4**
+**Open Beta 0.3.0**
 
-- Compacted Top Bar so when you hover over buy soldiers/workers, there is a drop down menu.
-- Reformatted the help menu so that it complies with the last update.
+- Saves the game when you quit. Still a bit buggy.
